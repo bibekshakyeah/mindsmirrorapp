@@ -2,16 +2,19 @@ import type { AxiosError } from 'axios';
 import { createQuery } from 'react-query-kit';
 
 import { client } from '../common';
-import type { Post } from './types';
+import type { JournalEntry } from './types';
 
 type Variables = { id: string };
-type Response = Post;
+type Response = JournalEntry;
 
-export const usePost = createQuery<Response, Variables, AxiosError>({
-  queryKey: ['posts'],
+export const useJournalEntry = createQuery<Response, Variables, AxiosError>({
+  queryKey: ['journal-entries'],
   fetcher: (variables) => {
     return client
-      .get(`posts/${variables.id}`)
+      .get(`journal/entries/${variables.id}`)
       .then((response) => response.data);
   },
 });
+
+// Legacy alias for backward compatibility
+export const usePost = useJournalEntry;

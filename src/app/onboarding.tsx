@@ -21,23 +21,23 @@ export default function Onboarding() {
       </View>
       <View className="justify-end ">
         <Text className="my-3 text-center text-5xl font-bold">
-          Obytes Starter
+          Mind Mirror
         </Text>
         <Text className="mb-2 text-center text-lg text-gray-600">
-          The right way to build your mobile app
+          Reflect on your thoughts, discover your mind
         </Text>
 
         <Text className="my-1 pt-6 text-left text-lg">
-          🚀 Production-ready{' '}
+          🧠 Self-reflection & mindfulness{' '}
         </Text>
         <Text className="my-1 text-left text-lg">
-          🥷 Developer experience + Productivity
+          📝 Journal your thoughts & emotions
         </Text>
         <Text className="my-1 text-left text-lg">
-          🧩 Minimal code and dependencies
+          🎯 Track your mental well-being
         </Text>
         <Text className="my-1 text-left text-lg">
-          💪 well maintained third-party libraries
+          🌟 Discover patterns in your thinking
         </Text>
       </View>
       <SafeAreaView className="mt-6">

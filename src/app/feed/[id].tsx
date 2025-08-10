@@ -41,7 +41,7 @@ export default function Post() {
       <Stack.Screen options={{ title: 'Post', headerBackTitle: 'Feed' }} />
       <FocusAwareStatusBar />
       <Text className="text-xl">{data.title}</Text>
-      <Text>{data.body} </Text>
+      <Text>{data.content} </Text>
     </View>
   );
 }

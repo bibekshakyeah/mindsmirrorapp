@@ -15,7 +15,7 @@ import {
 
 const schema = z.object({
   title: z.string().min(10),
-  body: z.string().min(120),
+  content: z.string().min(120),
 });
 
 type FormType = z.infer<typeof schema>;
@@ -29,7 +29,14 @@ export default function AddPost() {
   const onSubmit = (data: FormType) => {
     console.log(data);
     addPost(
-      { ...data, userId: 1 },
+      { 
+        ...data, 
+        mood: 5, // Default mood
+        emotions: ['contentment'], // Default emotion
+        energyLevel: 'moderate', // Default energy level
+        tags: [], // Empty tags
+        isPrivate: false, // Public by default
+      },
       {
         onSuccess: () => {
           showMessage({
@@ -61,11 +68,11 @@ export default function AddPost() {
           testID="title"
         />
         <ControlledInput
-          name="body"
+          name="content"
           label="Content"
           control={control}
           multiline
-          testID="body-input"
+          testID="content-input"
         />
         <Button
           label="Add Post"

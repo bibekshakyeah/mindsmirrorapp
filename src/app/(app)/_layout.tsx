@@ -7,6 +7,8 @@ import {
   Feed as FeedIcon,
   Settings as SettingsIcon,
   Style as StyleIcon,
+  Territory as TerritoryIcon,
+  Home as WalkIcon,
 } from '@/components/ui/icons';
 import { useAuth, useIsFirstTime } from '@/lib';
 
@@ -49,6 +51,24 @@ export default function TabLayout() {
           headerShown: false,
           tabBarIcon: ({ color }) => <StyleIcon color={color} />,
           tabBarButtonTestID: 'style-tab',
+        }}
+      />
+      <Tabs.Screen
+        name="trails"
+        options={{
+          title: 'Walk',
+          headerShown: false,
+          tabBarIcon: ({ color }) => <WalkIcon color={color} />,
+          tabBarButtonTestID: 'walk-tab',
+        }}
+      />
+      <Tabs.Screen
+        name="territories"
+        options={{
+          title: 'Territory',
+          headerShown: false,
+          tabBarIcon: ({ color }) => <TerritoryIcon color={color} />,
+          tabBarButtonTestID: 'territory-tab',
         }}
       />
       <Tabs.Screen
